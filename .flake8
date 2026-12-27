@@ -1,0 +1,3 @@
+[flake8]
+exclude = venv,migrations,staticfiles,__pycache__
+per-file-ignores = */settings.py:E501
